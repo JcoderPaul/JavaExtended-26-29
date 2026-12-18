@@ -1,4 +1,4 @@
-[Interface Path](https://docs.oracle.com/javase/8/docs/api/java/nio/file/Path.html)
+[Interface Path (Java 8)](https://docs.oracle.com/javase/8/docs/api/java/nio/file/Path.html)
 
 ---
 ### Interface Path
@@ -103,7 +103,7 @@
 
 ---
 **Более подробно см.** 
-- [Path (java 11)](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/nio/file/Path.html)
+- [Interface Path (java 11)](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/nio/file/Path.html)
 - [Interface Path (java 17)](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/nio/file/Path.html)
 
 ---
