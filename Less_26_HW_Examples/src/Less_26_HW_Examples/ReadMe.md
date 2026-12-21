@@ -1,6 +1,3 @@
-Данные примеры больше бы подошли [для раздела JavaExtended-30-32](https://github.com/JcoderPaul/JavaExtended-30-32).
-
----
 **1.** Задан файл с текстом, найти и вывести в консоль все слова, начинающиеся с гласной буквы.
 
 **[Less_26_HW_Examples_1](./Less_26_HW_Examples_1.java)**
@@ -24,3 +21,9 @@
 **5.** Задан файл с JAVA-кодом. Прочитать текст программы из файла и записать в другой файл в обратном порядку символы каждой строки.
 
 **[Less_26_HW_Examples_5](./Less_26_HW_Examples_5.java)**
+
+---
+**Доп. материалы:**
+- [Интерфейс Path](./InterfacePath.md)
+- [Особенности работы метода Path.of()](./PathOfWorking.md)
+- [Enum StandardOpenOption](./StandardOpenOption.md)
